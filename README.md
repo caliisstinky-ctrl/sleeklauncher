@@ -1,4 +1,4 @@
-![SleekLauncher banner](assets/banner.svg)
+![SleekLauncher banner](assets/banner-v0190.svg)
 
 <div align="center">
 
@@ -15,12 +15,12 @@
 # ✨ SleekLauncher
 
 ![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/version-v0.18.0-blue?style=flat-square)
+![Version](https://img.shields.io/badge/version-v0.19.0-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
 **A sleek, minimal Android launcher.**
 
-by **Cali** · vibe coded with Muse, your personal agent · FOSS
+by **Cali** · FOSS
 
 [⬇️ Download the latest APK](../../releases/latest) · [📦 All releases](../../releases)
 
@@ -28,20 +28,22 @@ by **Cali** · vibe coded with Muse, your personal agent · FOSS
 
 ---
 
-## ✨ Features
+## ✨ What's new in v0.19.0  
 
-- 🏠 **Clean home screen** — a sleek, uncluttered launcher that stays out of your way
-- ⚡ **Fast & lightweight** — quick to open, easy on your phone
-- 🎨 **Minimal by design** — simple, modern, and focused on your apps
-- 🔓 **Free & open source** — no accounts, no ads, no tracking
+Built after OpenLauncher and Lawnchair research: finished alphabet wave rail, ranked fuzzy search with sub-options, home/clock/font/favorites/folders, media dock/timeline, outline/per-app icon overrides/custom labels, notification hub, Work/Private sections, backup/Nova import, Dev tab, and gesture-nav flush-bottom adaptation. Tests: 48/48. Untested on-device; some items deferred.  ## ✨ Features
+
+- 🏠 **Home, clock, font, favorites & folders** — clean home screen that stays out of your way
+- 🔤 **Alphabet wave rail & ranked fuzzy search** — with search sub-options
+- 🎨 **Outline styling, per-app icon overrides & custom labels** — plus media dock/timeline
+- 🔔 **Notification hub, Work/Private sections, backup & Nova import, Dev tab** — gesture-nav flush-bottom adaptation; free & open source, no accounts, no ads, no tracking
 
 ## 📲 Install
 
-1. Download `sleeklauncher-v0.18.0.apk` from the [latest release](../../releases/latest).
+1. Download `sleeklauncher-v0.19.0.apk` from the [latest release](../../releases/latest).
 2. Open the APK on your Android phone and allow installs from your browser/files app if asked.
 3. Open SleekLauncher and set it as your default home app when Android prompts you.
 
-> **Latest release: v0.18.0**
+> **Latest release: v0.19.0**
 
 ## 🛠️ Building
 
