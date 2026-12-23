@@ -1,3 +1,5 @@
+![SleekLauncher banner](assets/banner.svg)
+
 <div align="center">
 
 ```text
